@@ -1,0 +1,46 @@
+{
+  "name": "n8n-nodes-formbnb",
+  "version": "0.9.0",
+  "description": "n8n community node for FormBnB — trigger workflows on new submissions, create forms, and submit data",
+  "license": "MIT",
+  "homepage": "https://formbnb.com",
+  "keywords": [
+    "n8n-community-node-package"
+  ],
+  "author": {
+    "name": "FormBnB",
+    "email": "saeedmshdi@gmail.com",
+    "url": "https://formbnb.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/formbnb/n8n-nodes-formbnb.git"
+  },
+  "scripts": {
+    "build": "n8n-node build",
+    "lint": "n8n-node lint",
+    "lint:fix": "n8n-node lint --fix",
+    "release": "n8n-node release"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/FormBnBApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/FormBnB/FormBnB.node.js",
+      "dist/nodes/FormBnB/FormBnBTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "*",
+    "eslint": "9.39.4",
+    "typescript": "5.9.3"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
